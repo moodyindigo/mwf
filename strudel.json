@@ -1,0 +1,4 @@
+{
+  "_base": "https://john-szetho.github.io/your-repo/",
+  "$soundbank": ["$folder/sample.wav", "$folder/sample.wav", "$folder/sample.wav"]
+}
