@@ -12,5 +12,6 @@
     "bass/mwf_bass_9.mp3",
     "bass/mwf_bass_10.mp3",
     "bass/mwf_bass_11.mp3"
-  ]
+  ],
+  "samples": ["samples/mwf_sample_1.mp3"]
 }
